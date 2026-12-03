@@ -31,15 +31,15 @@ table nobody reads.
 
 | Repo | Version | Release | Tags on main | Unreleased | CI | PRs | Unmerged | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| nettail | 0.22.0 | v0.22.0 | all 28 | 1 commit | success | 1 | dependabot/github_actions/actions/download-artifact-8.0.2 (+1/-0) | PyPI 0.22.0, GHCR 0.22.0, Docker Hub 0.22.0 |
-| netflume | 0.6.0 | v0.6.0 | all 8 | 10 commits | success | 4 | dependabot/github_actions/pypa/gh-action-pypi-publish-1.14.3 (+1/-0), dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-0), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-0), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-0) | PyPI 0.6.0 |
-| lanname | 0.5.0 | v0.5.0 | all 6 | 6 commits | success | 1 | dependabot/github_actions/pypa/gh-action-pypi-publish-1.14.3 (+1/-0) | PyPI 0.5.0 |
-| readerboard | 0.10.1 | v0.10.1 | all 19 | 6 commits | success | 4 | dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-0), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-0), dependabot/pip/pytest-asyncio-1.5.0 (+1/-0), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-0) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
-| bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 9 commits | success | 0 | split-app-js (+2/-31) | GHCR 1.4.0, Docker Hub 1.4.0 |
-| cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | none | success | 0 | none | none |
-| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.6 (+1/-0) | none |
+| nettail | 0.22.0 | v0.22.0 | all 28 | 2 commits | success | 1 | dependabot/github_actions/actions/download-artifact-8.0.2 (+1/-1) | PyPI 0.22.0, GHCR 0.22.0, Docker Hub 0.22.0 |
+| netflume | 0.6.0 | v0.6.0 | all 8 | 11 commits | success | 4 | dependabot/github_actions/pypa/gh-action-pypi-publish-1.14.3 (+1/-1), dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-1), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-1), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-1) | PyPI 0.6.0 |
+| lanname | 0.5.0 | v0.5.0 | all 6 | 7 commits | success | 1 | dependabot/github_actions/pypa/gh-action-pypi-publish-1.14.3 (+1/-1) | PyPI 0.5.0 |
+| readerboard | 0.10.1 | v0.10.1 | all 19 | 7 commits | success | 4 | dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-1), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-1), dependabot/pip/pytest-asyncio-1.5.0 (+1/-1), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-1) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
+| bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 0 | split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
+| cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
+| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.6 (+1/-2) | none |
 
-<sub>Generated: 2026-12-02 03:47 UTC</sub>
+<sub>Generated: 2026-12-03 08:27 UTC</sub>
 
 <!-- sweep:end -->
 
