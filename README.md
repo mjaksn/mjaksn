@@ -85,9 +85,9 @@ added there is a row checked here.
 
 Still waiting:
 
-- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.166](https://github.com/mjaksn/readerboard/pull/132), ready 2026-12-10 13:11 UTC
+- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.166](https://github.com/mjaksn/readerboard/pull/132), ready 2026-12-12 12:53 UTC
 
-<sub>Checked: 2026-12-04 16:14 UTC</sub>
+<sub>Checked: 2026-12-05 16:29 UTC</sub>
 
 <!-- cool:end -->
 
