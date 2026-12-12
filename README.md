@@ -76,8 +76,6 @@ added there is a row checked here.
 - netflume: [ci: bump pycparser from 3.0 to 3.11 in /.github/requirements](https://github.com/mjaksn/netflume/pull/74)
 - netflume: [ci: bump librt from 0.15.0 to 0.17.0 in /.github/requirements](https://github.com/mjaksn/netflume/pull/73)
 - netflume: [ci: bump mypy-extensions from 1.1.0 to 1.2.0 in /.github/requirements](https://github.com/mjaksn/netflume/pull/72)
-- netflume: [ci: bump pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3](https://github.com/mjaksn/netflume/pull/71)
-- lanname: [ci: bump pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3](https://github.com/mjaksn/lanname/pull/48)
 - readerboard: [ci: bump actions/upload-artifact from 7.0.1 to 7.0.2](https://github.com/mjaksn/readerboard/pull/134)
 - readerboard: [deps: bump pytest-asyncio from 1.4.1 to 1.5.0](https://github.com/mjaksn/readerboard/pull/133)
 - toolshed: [ci: bump ruff from 0.17.5 to 0.17.6 in /.github](https://github.com/mjaksn/toolshed/pull/57)
@@ -87,7 +85,7 @@ Still waiting:
 - readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.166](https://github.com/mjaksn/readerboard/pull/132), ready 2026-12-12 12:53 UTC
 - readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131), ready 2026-12-17 16:21 UTC
 
-<sub>Checked: 2026-12-11 07:36 UTC</sub>
+<sub>Checked: 2026-12-12 07:35 UTC</sub>
 
 <!-- cool:end -->
 
