@@ -83,9 +83,9 @@ added there is a row checked here.
 
 Still waiting:
 
-- readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131), ready 2026-12-17 16:21 UTC
+- readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131), ready 2026-12-24 17:06 UTC
 
-<sub>Checked: 2026-12-13 07:35 UTC</sub>
+<sub>Checked: 2026-12-18 07:35 UTC</sub>
 
 <!-- cool:end -->
 
