@@ -79,13 +79,15 @@ added there is a row checked here.
 - readerboard: [ci: bump actions/upload-artifact from 7.0.1 to 7.0.2](https://github.com/mjaksn/readerboard/pull/134)
 - readerboard: [deps: bump pytest-asyncio from 1.4.1 to 1.5.0](https://github.com/mjaksn/readerboard/pull/133)
 - readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.166](https://github.com/mjaksn/readerboard/pull/132)
-- toolshed: [ci: bump ruff from 0.17.5 to 0.17.6 in /.github](https://github.com/mjaksn/toolshed/pull/57)
+- toolshed: [ci: bump ruff from 0.17.5 to 0.17.7 in /.github](https://github.com/mjaksn/toolshed/pull/63)
 
 Still waiting:
 
+- readerboard: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/readerboard/pull/137), ready 2026-12-26 05:09 UTC
 - readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131), ready 2026-12-24 17:06 UTC
+- bravia-http-remote: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/bravia-http-remote/pull/39), ready 2026-12-26 05:09 UTC
 
-<sub>Checked: 2026-12-18 07:35 UTC</sub>
+<sub>Checked: 2026-12-19 07:33 UTC</sub>
 
 <!-- cool:end -->
 
