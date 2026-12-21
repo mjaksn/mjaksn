@@ -34,12 +34,12 @@ table nobody reads.
 | nettail | 0.23.1 | v0.23.1 | all 30 | none | success | 2 | dependabot/docker/python-08a4c22 (+1/-2), dependabot/github_actions/actions/download-artifact-8.0.2 (+1/-3) | PyPI 0.23.1, GHCR 0.23.1, Docker Hub 0.23.1 |
 | netflume | 0.6.0 | v0.6.0 | all 8 | 12 commits | success | 3 | dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-2), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-2), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-2) | PyPI 0.6.0 |
 | lanname | 0.5.0 | v0.5.0 | all 6 | 8 commits | success | 0 | none | PyPI 0.5.0 |
-| readerboard | 0.10.1 | v0.10.1 | all 19 | 7 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-0), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-1), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-1), dependabot/pip/pytest-asyncio-1.5.0 (+1/-1), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-1) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
+| readerboard | 0.10.1 | v0.10.1 | all 19 | 10 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-3), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-4), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-2), dependabot/pip/pytest-asyncio-1.5.0 (+1/-4), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-4), docs/sign-content-diagrams (+4/-2) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
 | bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
 | cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
-| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.7 (+1/-1) | none |
+| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.7 (+1/-2) | none |
 
-<sub>Generated: 2026-12-20 07:03 UTC</sub>
+<sub>Generated: 2026-12-21 07:03 UTC</sub>
 
 <!-- sweep:end -->
 
