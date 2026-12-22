@@ -83,11 +83,11 @@ added there is a row checked here.
 Still waiting:
 
 - readerboard: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/readerboard/pull/137), ready 2026-12-26 11:10 UTC
-- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.169](https://github.com/mjaksn/readerboard/pull/132), ready 2026-12-24 21:44 UTC
+- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.169](https://github.com/mjaksn/readerboard/pull/132), ready 2026-12-28 14:34 UTC
 - readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131), ready 2026-12-24 17:06 UTC
 - bravia-http-remote: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/bravia-http-remote/pull/39), ready 2026-12-26 11:10 UTC
 
-<sub>Checked: 2026-12-21 07:33 UTC</sub>
+<sub>Checked: 2026-12-22 07:33 UTC</sub>
 
 <!-- cool:end -->
 
