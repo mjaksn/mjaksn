@@ -10,6 +10,7 @@ dependencies, and each one built to be read as well as run.
 | [netflume](https://github.com/mjaksn/netflume) | NetFlow v5, NetFlow v9 and IPFIX collection and parsing, as a library | [![PyPI](https://img.shields.io/pypi/v/netflume)](https://pypi.org/project/netflume/) | [![CI](https://github.com/mjaksn/netflume/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/netflume/actions/workflows/ci.yml) |
 | [lanname](https://github.com/mjaksn/lanname) | Address to hostname lookup on a local network: reverse DNS, mDNS and NetBIOS, cached and non-blocking | [![PyPI](https://img.shields.io/pypi/v/lanname)](https://pypi.org/project/lanname/) | [![CI](https://github.com/mjaksn/lanname/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/lanname/actions/workflows/ci.yml) |
 | [readerboard](https://github.com/mjaksn/readerboard) | An HTTP service for BetaBrite and Alpha protocol LED signs, with alerts, scheduling and clock sync | [![PyPI](https://img.shields.io/pypi/v/readerboard)](https://pypi.org/project/readerboard/) | [![CI](https://github.com/mjaksn/readerboard/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/readerboard/actions/workflows/ci.yml) |
+| [stormhook](https://github.com/mjaksn/stormhook) | Watches public weather data for one location and calls webhooks when configured triggers fire | [![PyPI](https://img.shields.io/pypi/v/stormhook)](https://pypi.org/project/stormhook/) | [![CI](https://github.com/mjaksn/stormhook/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/stormhook/actions/workflows/ci.yml) |
 | [bravia-http-remote](https://github.com/mjaksn/bravia-http-remote) | A single-page console for controlling a Sony Bravia display over your network | [![Release](https://img.shields.io/github/v/release/mjaksn/bravia-http-remote)](https://github.com/mjaksn/bravia-http-remote/releases/latest) | [![CI](https://github.com/mjaksn/bravia-http-remote/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/bravia-http-remote/actions/workflows/ci.yml) |
 | [cec-ir-bridge](https://github.com/mjaksn/cec-ir-bridge) | Volume control for an IR-only soundbar from the Apple TV Remote app, over HDMI-CEC and an ESP32 IR blaster | [![Release](https://img.shields.io/github/v/release/mjaksn/cec-ir-bridge)](https://github.com/mjaksn/cec-ir-bridge/releases/latest) | [![CI](https://github.com/mjaksn/cec-ir-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/cec-ir-bridge/actions/workflows/ci.yml) |
 | [toolshed](https://github.com/mjaksn/toolshed) | Small scripts and helper apps that belong to no particular project, one directory per tool, and mixed languages on purpose | no releases | [![CI](https://github.com/mjaksn/toolshed/actions/workflows/ci.yml/badge.svg)](https://github.com/mjaksn/toolshed/actions/workflows/ci.yml) |
@@ -35,11 +36,12 @@ table nobody reads.
 | netflume | 0.6.0 | v0.6.0 | all 8 | 12 commits | success | 3 | dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-2), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-2), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-2) | PyPI 0.6.0 |
 | lanname | 0.5.0 | v0.5.0 | all 6 | 8 commits | success | 0 | none | PyPI 0.5.0 |
 | readerboard | 0.10.1 | v0.10.1 | all 19 | 11 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-4), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-5), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-3), dependabot/pip/pytest-asyncio-1.5.0 (+1/-5), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-5), docs/sign-content-diagrams (+4/-3) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
+| stormhook | 0.1.1 | v0.1.1 | all 2 | 3 commits | success | 0 | none | PyPI 0.1.1, GHCR 0.1.1, Docker Hub 0.1.1 |
 | bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
 | cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
 | toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.8 (+1/-0) | none |
 
-<sub>Generated: 2026-12-26 07:03 UTC</sub>
+<sub>Generated: 2026-12-26 21:56 UTC</sub>
 
 <!-- sweep:end -->
 
