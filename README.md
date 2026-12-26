@@ -37,9 +37,9 @@ table nobody reads.
 | readerboard | 0.10.1 | v0.10.1 | all 19 | 11 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-4), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-5), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-3), dependabot/pip/pytest-asyncio-1.5.0 (+1/-5), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-5), docs/sign-content-diagrams (+4/-3) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
 | bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
 | cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
-| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.7 (+1/-3) | none |
+| toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.8 (+1/-0) | none |
 
-<sub>Generated: 2026-12-22 07:03 UTC</sub>
+<sub>Generated: 2026-12-26 07:03 UTC</sub>
 
 <!-- sweep:end -->
 
