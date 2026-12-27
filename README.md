@@ -36,12 +36,12 @@ table nobody reads.
 | netflume | 0.6.0 | v0.6.0 | all 8 | 12 commits | success | 3 | dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-2), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-2), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-2) | PyPI 0.6.0 |
 | lanname | 0.5.0 | v0.5.0 | all 6 | 8 commits | success | 0 | none | PyPI 0.5.0 |
 | readerboard | 0.10.1 | v0.10.1 | all 19 | 11 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-4), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-5), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-3), dependabot/pip/pytest-asyncio-1.5.0 (+1/-5), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-5), docs/sign-content-diagrams (+4/-3) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
-| stormhook | 0.1.1 | v0.1.1 | all 2 | 3 commits | success | 0 | none | PyPI 0.1.1, GHCR 0.1.1, Docker Hub 0.1.1 |
+| stormhook | 0.1.2 | v0.1.2 | all 3 | none | success | 1 | feat/mqtt-sensors (+1/-0) | PyPI 0.1.2, GHCR 0.1.2, Docker Hub 0.1.2 |
 | bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
 | cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
 | toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.8 (+1/-0) | none |
 
-<sub>Generated: 2026-12-26 21:56 UTC</sub>
+<sub>Generated: 2026-12-27 07:03 UTC</sub>
 
 <!-- sweep:end -->
 
