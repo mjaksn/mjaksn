@@ -34,14 +34,19 @@ table nobody reads.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | nettail | 0.23.1 | v0.23.1 | all 30 | 1 commit | success | 2 | dependabot/docker/python-08a4c22 (+1/-3), dependabot/github_actions/actions/download-artifact-8.0.2 (+1/-4) | PyPI 0.23.1, GHCR 0.23.1, Docker Hub 0.23.1 |
 | netflume | 0.6.0 | v0.6.0 | all 8 | 12 commits | success | 3 | dependabot/pip/dot-github/requirements/librt-0.17.0 (+1/-2), dependabot/pip/dot-github/requirements/mypy-extensions-1.2.0 (+1/-2), dependabot/pip/dot-github/requirements/pycparser-3.11 (+1/-2) | PyPI 0.6.0 |
-| lanname | 0.5.0 | v0.5.0 | all 6 | 8 commits | success | 0 | none | PyPI 0.5.0 |
+| lanname | 0.5.0 | v0.5.0 | all 6 | 8 commits | success | 2 | dependabot/pip/tools/poker/pyside6-essentials-6.12.1 (+1/-0), dependabot/pip/tools/poker/shiboken6-6.12.1 (+1/-0) | PyPI 0.5.0 |
 | readerboard | 0.10.1 | v0.10.1 | all 19 | 11 commits | success | 5 | dependabot/docker/python-3.15.3-slim (+1/-4), dependabot/github_actions/actions/upload-artifact-7.0.2 (+1/-5), dependabot/pip/fastapi-gte-0.141.1-and-lt-0.166 (+1/-3), dependabot/pip/pytest-asyncio-1.5.0 (+1/-5), dependabot/pip/ruff-gte-0.16.2-and-lt-0.18 (+1/-5), docs/sign-content-diagrams (+4/-3) | PyPI 0.10.1, GHCR 0.10.1, Docker Hub 0.10.1 |
-| stormhook | 0.3.0 | v0.3.0 | all 5 | 1 commit | success | 1 | feat/or-conditions-and-blueprint-name (+25/-0) | PyPI 0.3.0, GHCR 0.3.0, Docker Hub 0.3.0 |
-| bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
+| stormhook | 0.4.0 | v0.4.0 | all 6 | 1 commit | success | 1 | dependabot/docker/python-3.15.3-slim (+1/-0) | PyPI 0.3.0, GHCR 0.4.0, Docker Hub missing 0.4.0 |
+| bravia-http-remote | 1.4.0 | v1.4.0 | all 5 | 10 commits | success | 2 | dependabot/docker/python-3.15.3-slim (+1/-0), dependabot/github_actions/actions/setup-node-7.2.0 (+1/-0), split-app-js (+2/-32) | GHCR 1.4.0, Docker Hub 1.4.0 |
 | cec-ir-bridge | 0.1.4 | v0.1.4 | all 5 | 1 commit | success | 0 | none | none |
 | toolshed | none | none | none | n/a | success | 1 | dependabot/pip/dot-github/ruff-0.17.8 (+1/-0) | none |
 
-<sub>Generated: 2026-12-31 07:03 UTC</sub>
+Worth knowing:
+
+- stormhook: PyPI has 0.3.0, main says 0.4.0
+- stormhook: docker.io/mjaksn/stormhook has no 0.4.0 tag
+
+<sub>Generated: 2027-01-02 07:03 UTC</sub>
 
 <!-- sweep:end -->
 
