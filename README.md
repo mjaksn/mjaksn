@@ -83,18 +83,19 @@ added there is a row checked here.
 - netflume: [ci: bump pycparser from 3.0 to 3.11 in /.github/requirements](https://github.com/mjaksn/netflume/pull/74)
 - netflume: [ci: bump librt from 0.15.0 to 0.17.0 in /.github/requirements](https://github.com/mjaksn/netflume/pull/73)
 - netflume: [ci: bump mypy-extensions from 1.1.0 to 1.2.0 in /.github/requirements](https://github.com/mjaksn/netflume/pull/72)
+- lanname: [poker: bump pyside6-essentials from 6.12.0 to 6.12.1 in /tools/poker](https://github.com/mjaksn/lanname/pull/52)
+- lanname: [poker: bump shiboken6 from 6.12.0 to 6.12.1 in /tools/poker](https://github.com/mjaksn/lanname/pull/51)
 - readerboard: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/readerboard/pull/137)
 - readerboard: [ci: bump actions/upload-artifact from 7.0.1 to 7.0.2](https://github.com/mjaksn/readerboard/pull/134)
 - readerboard: [deps: bump pytest-asyncio from 1.4.1 to 1.5.0](https://github.com/mjaksn/readerboard/pull/133)
+- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.169](https://github.com/mjaksn/readerboard/pull/132)
 - readerboard: [deps: update ruff requirement from <0.17,>=0.16.2 to >=0.16.2,<0.18](https://github.com/mjaksn/readerboard/pull/131)
+- stormhook: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/stormhook/pull/56)
+- bravia-http-remote: [ci: bump actions/setup-node from 7.1.0 to 7.2.0](https://github.com/mjaksn/bravia-http-remote/pull/40)
 - bravia-http-remote: [deps: bump python from 3.15.2-slim to 3.15.3-slim](https://github.com/mjaksn/bravia-http-remote/pull/39)
 - toolshed: [ci: bump ruff from 0.17.5 to 0.17.8 in /.github](https://github.com/mjaksn/toolshed/pull/66)
 
-Still waiting:
-
-- readerboard: [deps: update fastapi requirement from <0.163,>=0.141.1 to >=0.141.1,<0.169](https://github.com/mjaksn/readerboard/pull/132), ready 2027-01-01 15:27 UTC
-
-<sub>Checked: 2026-12-31 07:33 UTC</sub>
+<sub>Checked: 2027-01-02 07:33 UTC</sub>
 
 <!-- cool:end -->
 
